@@ -22,14 +22,20 @@ export default defineConfig({
 				// links are relative to the repository (LICENSE, FORMAT.md). Pages
 				// serves those files at the same paths, so the links hold there too.
 				linkValidator: { errorOnRelativeLinks: false },
+				tabs: [
+					{
+						label: 'Guide',
+						link: '/zigbee-codec-catalog/overview',
+						items: [
+							{ label: 'Guide', items: ['overview', 'format'] },
+							{ label: 'Releases', items: [
+								{ label: 'Served releases (versions.json)', link: 'https://oss.pulzr.net/zigbee-codec-catalog/versions.json' },
+								{ label: 'Every release', link: 'https://github.com/pulzar-net/zigbee-codec-catalog/releases' },
+							] },
+						],
+					},
+				],
 			}),
-			sidebar: [
-				{ label: 'Guide', items: ['overview', 'format'] },
-				{ label: 'Releases', items: [
-					{ label: 'Served releases (versions.json)', link: 'https://oss.pulzr.net/zigbee-codec-catalog/versions.json' },
-					{ label: 'Every release', link: 'https://github.com/pulzar-net/zigbee-codec-catalog/releases' },
-				] },
-			],
 		}),
 	],
 });
